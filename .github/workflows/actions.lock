@@ -17,7 +17,7 @@ workflows:
         - 'hashicorp/setup-terraform@v4.0.1'
         - 'opentofu/setup-opentofu@v2.0.2'
     '.github/workflows/release.yml':
-        - '1password/load-secrets-action@v5.0.1'
+        - '1password/load-secrets-action@v5.0.2'
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -29,9 +29,9 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'github/codeql-action@v4.39.5'
 dependencies:
-    '1password/load-secrets-action@v5.0.1':
-        ref: 'v5.0.1'
-        commit: 'sha1-70062d7a876d3eb6334754fa26efd2fbd90c32f2'
+    '1password/load-secrets-action@v5.0.2':
+        ref: 'v5.0.2'
+        commit: 'sha1-55bb48c218ea7595f76ba4566718d9d09d9ab9c8'
         owner_id: 38230737
         repo_id: 368976838
     'actions/attest-build-provenance@v4.2.2':
