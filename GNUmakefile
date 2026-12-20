@@ -1,6 +1,6 @@
 SHELL := /bin/sh
 
-GOLANGCI_LINT_VERSION := v2.13.2
+GOLANGCI_LINT_VERSION := v2.16.0
 GOBIN ?= $$(go env GOPATH)/bin
 GOLANGCI_LINT := $(GOBIN)/golangci-lint
 
