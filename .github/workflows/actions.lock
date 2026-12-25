@@ -7,7 +7,7 @@ workflows:
     '.github/workflows/acceptance-run.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'azure/login@v3.1.0'
+        - 'azure/login@v3.1.1'
         - 'hashicorp/setup-terraform@v4.0.1'
     '.github/workflows/acceptance.yml': []
     '.github/workflows/ci.yml':
@@ -17,7 +17,7 @@ workflows:
         - 'hashicorp/setup-terraform@v4.0.1'
         - 'opentofu/setup-opentofu@v2.0.2'
     '.github/workflows/release.yml':
-        - '1password/load-secrets-action@v5.0.1'
+        - '1password/load-secrets-action@v5.0.2'
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -27,11 +27,11 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'github/codeql-action@v4.39.5'
+        - 'github/codeql-action@v4.39.7'
 dependencies:
-    '1password/load-secrets-action@v5.0.1':
-        ref: 'v5.0.1'
-        commit: 'sha1-70062d7a876d3eb6334754fa26efd2fbd90c32f2'
+    '1password/load-secrets-action@v5.0.2':
+        ref: 'v5.0.2'
+        commit: 'sha1-55bb48c218ea7595f76ba4566718d9d09d9ab9c8'
         owner_id: 38230737
         repo_id: 368976838
     'actions/attest-build-provenance@v4.2.2':
@@ -76,14 +76,14 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'azure/login@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-a641126d1b8aa4d1fa005f4f92df94a3a4c4c906'
+    'azure/login@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-dd104cccd42cbd608de2c6d3d0c5822097a29b4e'
         owner_id: 6844498
         repo_id: 210798615
-    'github/codeql-action@v4.39.5':
-        ref: 'v4.39.5'
-        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'golang/govulncheck-action@v1.1.0':
